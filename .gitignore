@@ -1,0 +1,13 @@
+# Ignore Visual Studio temporary files, build results, and caches
+.vs/
+*.vsidx
+*.suo
+*.user
+*.cache
+*.log
+*.obj
+*.exe
+*.pdb
+*.db
+Debug/
+Release/
